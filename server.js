@@ -15,7 +15,7 @@ app.get('/api/health', (_req, res) => {
 });
 
 const PORT = process.env.API_PORT || 3000;
-app.listen(PORT, '127.0.0.1', () => {
+app.listen(PORT, '0.0.0.0', () => {
   console.log(`🚀 API-сервер запущен: http://localhost:${PORT}`);
   console.log(`   Healthcheck: http://localhost:${PORT}/api/health`);
 });
